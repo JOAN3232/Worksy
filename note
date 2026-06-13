@@ -1,0 +1,219 @@
+// MY CODEVEDA INTERNSSHIP PROJECT STARTS 
+// NOTES :
+
+// 1.npm init -y -> created package.json
+// -------------------------------------------------------------------
+// 2. I have installed 
+// a. express
+// b. mongoose
+// c. cors
+// d. dotenv
+// e. bcryptjs
+// f. jsonwebtoken
+// g. socket.io
+// h. nodemon
+
+// --------------------------------------------------------------------
+// EXPRESS
+// const express = require("express");
+
+// Purpose:
+
+// creates your backend server,
+// handles routes/API endpoints.
+
+// Example:
+
+// GET /users
+// POST /login
+
+// Express handles all that.
+
+// --------------------------------------------------------------------------------------------------------------------
+// MONGOOSE
+// const mongoose = require("mongoose");
+
+// Purpose:
+
+// connects Node.js to MongoDB,
+// helps create database models.
+
+// Example:
+
+// User model
+// Booking model
+// Service model
+
+// -------------------------------------------------------------------------------
+// CORS
+// const cors = require("cors");
+
+// Purpose:
+// Allows frontend and backend communicate safely.
+
+// Without it:
+// React frontend cannot talk to backend.
+
+// ----------------------------------------------------------------------------------------
+// DOTENV
+// const dotenv = require("dotenv");
+
+// Purpose:
+// Loads hidden environment variables from .env.
+
+// Example:
+
+// MONGO_URI=xxxxx
+// JWT_SECRET=xxxxx
+
+// This protects sensitive data.
+
+
+// ---------------------------------------------------------------------
+// BCRYPTJS
+// const bcrypt = require("bcryptjs");
+
+// Purpose:
+// Hashes passwords before storing them.
+
+// Instead of:
+
+// 123456
+
+// Database stores:
+
+// $2a$10$asjdhjhsd...
+
+// Security 🔥
+
+
+// --------------------------------------------------------------------
+// JSONWEBTOKEN (JWT)
+// const jwt = require("jsonwebtoken");
+
+// Purpose:
+// Creates login tokens.
+
+// Used for:
+
+// authentication,
+// protected routes,
+// admin access.
+
+// ------------------------------------------------------------------------
+// SOCKET.IO
+// const io = require("socket.io");
+
+// Purpose:
+// Real-time communication.
+
+// Used for:
+
+// live chat,
+// notifications,
+// emergency alerts,
+// instant updates.
+
+// -------------------------------------------------------------------------
+// NODEMON
+// npm run dev
+
+// Purpose:
+// Automatically restarts server when you save changes.
+
+// Without nodemon:
+// you must stop/start server manually every time.
+
+
+
+// --------------------------------------------------------------------------------------------------
+// WHAT YOUR SERVER.JS IS DOING
+
+// Your current backend server:
+
+// const express = require("express");
+
+// ➡ Imports Express framework.
+
+// const cors = require("cors");
+
+// ➡ Allows frontend/backend communication.
+
+// const dotenv = require("dotenv");
+
+// ➡ Loads hidden environment variables.
+
+// dotenv.config();
+
+// ➡ Activates .env file.
+
+// const app = express();
+
+// ➡ Creates Express application/server.
+
+// app.use(cors());
+
+// ➡ Enables CORS globally.
+
+// app.use(express.json());
+
+// ➡ Allows backend receive JSON data.
+
+// Example:
+
+// {
+//   "name": "Joan"
+// }
+// app.get("/", (req, res) => {
+//   res.send("Worksy API is running...");
+// });
+
+// ➡ Creates a test route.
+
+// When you visit:
+
+// localhost:5000
+
+// You see:
+
+// Worksy API is running...
+// const PORT = process.env.PORT || 5000;
+
+// ➡ Uses .env port or defaults to 5000.
+
+// app.listen(PORT, () => {
+//   console.log(`Server running on port ${PORT}`);
+// });
+
+// ➡ Starts the backend server.\
+
+
+
+
+// PASSWORDS 
+// joan
+//  joanworksy123
+
+// mongodb+srv://joan:joanworksy123@cluster0.0fat0q1.mongodb.net/?appName=Cluster0
+
+// "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGJiMmVmZDBkOTA5M2M0MTYxYjU2OCIsImlhdCI6MTc3OTIzODQ1MiwiZXhwIjoxNzc5ODQzMjUyfQ.TtxH9Oww
+// "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGJiMmVmZDBkOTA5M2M0MTYxYjU2OCIsImlhdCI6MTc3OTIzOTE4MywiZXhwIjoxNzc5ODQzOTgzfQ.XeAzVOXe-pkIvd6uzVxGizNNQsImiYZU0Q4k_ti
+// "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGJiMmVmZDBkOTA5M2M0MTYxYjU2OCIsImlhdCI6MTc3OTI0MTQ2MSwiZXhwIjoxNzc5ODQ2MjYxfQ.jW55ZFsSfUioxB1Kla40xi-Hw3ehOsLnQh2
+
+// http://localhost:5000/api/auth/login
+// {
+//   "email": "joan@gmail.com",
+//   "password": "123456"
+// }
+
+// "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGJiMmVmZDBkOTA5M2M0MTYxYjU2OCIsImlhdCI6MTc3OTMzMjUzMiwiZXhwIjoxNzc5OTM3MzMyfQ.7iXYLCmhJMhYgq8rrIhCo17uyZWa59k9wjgp0x38fSA 
+
+// {
+//   "email": "joan@gmail.com",
+//   "password": "123456"
+// }
+
+// {
+//   "email": "mike@gmail.com",
+//   "password": "123456"
+// }
